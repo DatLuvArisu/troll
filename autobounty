@@ -1,0 +1,57 @@
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "3fad7472bd918a9e4ff94129"
+    getgenv().Setting = {
+        ["Team"] = "Pirate",
+        ["Method Click"] = {["Click Gun"] = false ,["Click Melee"] = true,["Click Sword"] = true,["Click Fruit"] = false, ["LowHealth"] = 3000, ["Delay Click"] = 0.3},
+        ["Race V4"] = {["Enable"] = true},
+        ["Webhook"] = {["Enabled"] = false,["Url Webhook"] = ""},
+        ["Misc"] = {["AutoBuyRandomandStoreFruit"] = true,["AutoBuySurprise"] = true},
+        ["SafeZone"] = {["Enable"] = true,["LowHealth"] = 4500,["MaxHealth"] = 5000,["Teleport Y"] = 5000},
+        ["Method Use Skill"] = {["Use Random"] = true,["Use Number"] = false},
+        ["Use random skill if player target low health"] = {
+            ["Enabled"] = true,
+            ["Low Health"] = 4000,
+        },
+        ["Use Portal Teleport"] = false,
+        ["Target Time"] = 50,
+        ["Aim Prediction"] = 1,
+        ["Select Region"] = {["Enabled"] = false,["Region"] = {["Singapore"] = true,["United States"] = true,["Netherlands"] = false,["Germany"] = false,["India"] = false,["Australia"] = false}},
+        ["Ignore Devil Fruit"] = {"Blade-Blade","Portal-Portal", "Yeti-Yeti", "Dragon-Dragon", "T-Rex-T-Rex", "Kitsune-Kitsune"}, 
+        ["Dodge Skill Player"] = true,
+        ["Spam Dash"] = false,
+        ["Weapons"] = {
+            ["Melee"] = {
+                ["Enable"] = true,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 0.5,["Number"] = 4},
+                    ["X"] = {["Enable"] = true,["HoldTime"] = 0.1,["Number"] = 7},
+                    ["C"] = {["Enable"] = true,["HoldTime"] = 0.1,["Number"] = 6},
+                },
+            },
+            ["Blox Fruit"] = {
+                ["Enable"] = true,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 0.1,["Number"] = 0.1},
+                    ["X"] = {["Enable"] = false,["HoldTime"] = 0.1,["Number"] = 2},
+                    ["C"] = {["Enable"] = false,["HoldTime"] = 0.3,["Number"] = 0},
+                    ["V"] = {["Enable"] = false,["HoldTime"] = 0.1,["Number"] = 0},
+                    ["F"] = {["Enable"] = false,["HoldTime"] = 0.3,["Number"] = 0},
+                },
+            },
+            ["Gun"] = {
+                ["Enable"] = true,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 1,["Number"] = 0},
+                    ["X"] = {["Enable"] = true,["HoldTime"] = 0.1,["Number"] = 0},
+                },
+            },
+            ["Sword"] = {
+                ["Enable"] = true,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 0.1,["Number"] = 3},
+                    ["X"] = {["Enable"] = true,["HoldTime"] = 0.6,["Number"] = 5},
+                },
+            },
+        }
+    }
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/BananaCat-BountyEz.lua"))()
